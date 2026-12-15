@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="60" viewBox="0 0 90 30" shape-rendering="crispEdges">
+  <title>./flag — Open the interactive wind tunnel</title>
+  <defs>
+    <linearGradient id="rim">
+      <stop stop-color="#64ffe5"/><stop offset=".48" stop-color="#62afff"/><stop offset="1" stop-color="#d890ff"/>
+    </linearGradient>
+    <linearGradient id="face" x2="0" y2="1">
+      <stop stop-color="#1d2f54"/><stop offset="1" stop-color="#0d132e"/>
+    </linearGradient>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      #prompt { animation: blink 1.2s steps(1) infinite }
+      #pointer { animation: tap 3.6s steps(1) infinite }
+      #key { animation: push 3.6s steps(1) infinite }
+      #stars { animation: glint 3.6s steps(1) infinite }
+      #rays { animation: click 3.6s steps(1) infinite }
+    }
+    @keyframes blink { 58% { opacity:0 } }
+    @keyframes tap {
+      65%,82% { transform:translate(-1px,-1px) }
+      68%,79% { transform:translate(-2px,-2px) }
+      71%,76% { transform:translate(-2px,-3px) }
+      72% { transform:translate(-2px,-2px) }
+      85% { transform:none }
+    }
+    @keyframes push { 72% { transform:translateY(1px) } 76% { transform:none } }
+    @keyframes glint { 24%,80% { opacity:.2 } 37%,91% { opacity:1 } }
+    @keyframes click { 72% { opacity:1 } 79% { opacity:0 } }
+  </style>
+  <!-- Bevel and pressed edge -->
+  <path fill="#090e24" d="M6 6H80V7H82V9H84V22H82V24H80V25H6V24H4V22H2V9H4V7H6Z"/>
+  <path fill="#53458d" d="M5 18H81V22H79V24H7V23H5Z"/>
+  <g id="key">
+    <path fill="#090e24" d="M6 3H80V4H82V6H84V20H82V22H80V23H6V22H4V20H2V6H4V4H6Z"/>
+    <path fill="url(#rim)" d="M6 4H80V5H81V7H83V19H81V21H80V22H6V21H5V19H3V7H5V5H6Z"/>
+    <path fill="url(#face)" d="M7 5H79V6H80V8H82V18H80V20H79V21H7V20H6V18H4V8H6V6H7Z"/>
+    <!-- Decorated egg -->
+    <g transform="translate(10 6)">
+      <path fill="#120e32" d="M4 0H8V1H9V2H10V4H11V6H12V11H11V13H9V14H3V13H1V11H0V6H1V4H2V2H3V1H4Z"/>
+      <path fill="#ffd583" d="M4 1H8V2H9V4H10V6H11V11H10V12H8V13H4V12H2V11H1V6H2V4H3V2H4Z"/>
+      <path fill="#f06e8c" d="M3 4H9V5H10V7H2V5H3ZM1 9H11V11H10V12H8V13H4V12H2V11H1Z"/>
+      <path fill="#ab56da" d="M8 2H9V4H8ZM9 4H10V6H9ZM9 9H11V11H10V12H8V13H4V12H7V11H9Z"/>
+      <path fill="#52f5d8" d="M1 6H3V7H5V6H7V7H9V6H11V9H9V10H7V9H5V10H3V9H1Z"/>
+      <path fill="#4f97ea" d="M9 7H11V9H9Z"/>
+      <path fill="#fff9d9" d="M4 2H6V3H5V4H4V5H3V3H4ZM2 7H3V9H2Z"/>
+      <path id="stars" fill="#ffedac" d="M0 1H1V2H2V3H1V4H0V3H-1V2H0ZM12 10H13V11H14V12H13V13H12V12H11V11H12ZM11 2H12V3H11Z"/>
+    </g>
+    <!-- Bitmap shell prompt and ./flag -->
+    <path fill="#ffb37f" d="M27 9H29V10H30V11H31V12H32V14H31V15H30V16H29V17H27V15H28V14H29V12H28V11H27Z"/>
+    <g fill="#99ffec">
+      <path d="M35 15H37V17H35ZM43 8H45V10H44V12H43V14H42V16H41V18H39V16H40V14H41V12H42V10H43Z"/>
+      <path d="M48 9H52V10H49V11H51V13H49V17H47V13H46V11H47V10H48Z"/>
+      <path d="M53 9H56V16H58V17H53V16H54V10H53Z"/>
+      <path fill-rule="evenodd" d="M60 11H64V12H65V17H60V16H59V14H60V13H63V12H60ZM61 14V16H63V14Z"/>
+      <path fill-rule="evenodd" d="M67 11H72V18H71V19H67V18H70V16H67V15H66V12H67ZM68 12V15H70V12Z"/>
+      <path id="prompt" d="M74 16H78V17H74Z"/>
+    </g>
+  </g>
+  <path id="rays" opacity="0" fill="#ffdd8c" d="M77 8H78V11H77ZM81 10H82V9H83V11H82V12H81ZM82 14H85V15H82ZM73 11H74V12H75V13H73Z"/>
+  <!-- Pixel hand -->
+  <g id="pointer">
+    <g transform="translate(76 15)">
+      <path fill="#080e23" d="M4 0H6V1H7V4H9V5H11V6H13V7H14V12H13V14H12V15H5V14H4V13H3V12H2V11H1V9H0V7H1V6H3V1H4Z"/>
+      <path fill="#fff9e9" d="M4 1H6V8H7V5H8V8H9V6H10V9H11V7H12V8H13V11H12V13H11V14H6V13H5V12H4V11H3V10H2V9H1V7H3V9H4Z"/>
+      <path fill="#a3b5eb" d="M5 1H6V8H5V3H4V2H5ZM12 8H13V11H12V13H11V14H6V13H10V12H11V11H12Z"/>
+    </g>
+  </g>
+</svg>
