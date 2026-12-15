@@ -57,4 +57,4 @@ We used [HyperAMP](https://github.com/oscomp/first-prize-osf2025-ft-Type1Hvisor)
 
 <kbd>MAIL</kbd> &nbsp; [baozixu99@163.com](mailto:baozixu99@163.com)
 
-<p align="center"><a href="https://baozixu99.github.io/OpticVault/?embed=aerodynamic-verlet-cloth&amp;theme=dark&amp;lang=en"><img src="./assets/wind-tunnel-wide.gif" width="100%" alt="Silk in a wind tunnel. Open the interactive cloth simulation."></a></p>
+<p align="center"><a href="https://baozixu99.github.io/OpticVault/?embed=aerodynamic-verlet-cloth&amp;theme=dark&amp;lang=en"><img src="./assets/wind-tunnel-wide.gif" width="100%" alt="Silk in a wind tunnel. Open the interactive cloth simulation."><br><sub>↑ Click the flag</sub></a></p>
